@@ -1,0 +1,6 @@
+@CommissionEngineApi_HostAddress = http://localhost:5102
+
+GET {{CommissionEngineApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
